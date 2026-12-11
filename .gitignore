@@ -1,0 +1,43 @@
+# Ignore the bulk of the Autopsy distribution binaries.
+# Only the macOS arm64 setup files and the patched TSK jar are tracked.
+
+# Platform binaries — Windows/Linux executables and libraries
+autopsy/7-Zip/
+autopsy/solr/
+autopsy/markmckinnon/
+autopsy/photorec/
+autopsy/postgresql/
+autopsy/python_modules/
+autopsy/KeywordSearch/
+
+# Large platform-specific bundled tools (macOS uses Homebrew equivalents)
+autopsy/gstreamer/
+autopsy/solr4/
+autopsy/plaso/
+autopsy/Tesseract-OCR/
+
+# Windows-only native libraries
+autopsy/modules/lib/
+
+# All jar files EXCEPT those in the NetBeans platform dirs and the patched TSK jar
+*.jar
+!platform/**/*.jar
+!harness/**/*.jar
+!java/**/*.jar
+!autopsy/modules/ext/sleuthkit-4.15.0.jar
+
+# Windows/Linux native binaries
+*.exe
+*.dll
+*.so
+*.a
+*.la
+*.chm
+*.sfx
+
+# macOS compiled output (not needed in repo)
+*.o
+*.lo
+
+# Autopsy runtime state
+bin/autopsy.conf.tmp
